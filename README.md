@@ -168,9 +168,22 @@ Each replication uses a fixed seed (1, 2, 3, ..., 8) to ensure results are repro
 
 ---
 
-## Author
+## Authors
 
-Ralph Vincent A. Camba
+**Developer:** Ralph Vincent A. Camba
+
+**Group Members:**
+- Ralph Vincent Camba
+- Lenard Andrei Panganiban
+- Brylle Julian Fajutnao
+- Chester King Calog
+- David Kalel Sta. Teresa
+- Erix Steven Crisostomo
+- Justin Miguel Antenor
+- John Klaine Mercado
+- Nigel Hans Nunez
+- Paul Raimiel Gonda
+- Richard Crue Torres
 
 **Course:** CS 321 / CS 324 / CSE 401  
 **Instructor:** Maurice Oliver Y. Dela Cruz  
