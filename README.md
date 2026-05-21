@@ -168,9 +168,9 @@ Each replication uses a fixed seed (1, 2, 3, ..., 8) to ensure results are repro
 
 ---
 
-## Authors
+## Author
 
-[Your group member names here]
+Ralph Vincent A. Camba
 
 **Course:** CS 321 / CS 324 / CSE 401  
 **Instructor:** Maurice Oliver Y. Dela Cruz  
@@ -179,6 +179,3 @@ Each replication uses a fixed seed (1, 2, 3, ..., 8) to ensure results are repro
 
 ---
 
-## License
-
-This project was created for academic purposes. Feel free to use it as a learning reference.

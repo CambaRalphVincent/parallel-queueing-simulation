@@ -20,7 +20,7 @@
  * To run after compiling:
  *     .\run_benchmark.exe    (on Windows PowerShell)
  *
- * Author: [Your Name]
+ * Author: Ralph Vincent A. Camba
  * Course: CS 321 / CS 324 / CSE 401
  */
 
