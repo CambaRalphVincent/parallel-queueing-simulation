@@ -1,0 +1,25 @@
+# Compiled C++ executables (regenerate with: g++ ...)
+*.exe
+*.o
+*.obj
+
+# Python cache and bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*~
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python virtual environments (if you create one later)
+venv/
+env/
+.venv/
